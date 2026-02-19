@@ -15,6 +15,7 @@ import { createDrawerNavigator } from "@react-navigation/drawer";
 
 import Landing from "./src/screens/Landing";
 import HomeScreen from './src/screens/HomeScreen';
+import Works from './src/screens/Works';
 import Settings from './src/screens/Settings';
 
 const Stack = createStackNavigator();
@@ -86,6 +87,7 @@ function HomeDrawer() {
       }}
     >
       <Drawer.Screen name="Home" component={HomeScreen} />
+      <Drawer.Screen name="Works" component={Works} />
       <Drawer.Screen name="Settings" component={Settings} />
     </Drawer.Navigator>
   );
@@ -103,6 +105,11 @@ export default function App() {
             <Stack.Screen
               name="Home"
               component={HomeDrawer}
+              options={{headerShown: false}}
+            />
+            <Stack.Screen
+              name="Works"
+              component={Works}
               options={{headerShown: false}}
             />
             <Stack.Screen
